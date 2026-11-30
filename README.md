@@ -67,7 +67,7 @@ saturation <- function(x, K) x / (x + K)
 **Regression:**
 
 ```r
-lm(member_signups ~ search_t + social_t + season + black_friday)
+lm(member_signups ~ search_t + social_t + season )
 ```
 
 **Choosing `theta` and `K`:** I tried 320 combinations. I fitted each one on the first 88 weeks and scored it on the last 16, which the model never saw. The best one became the main model. I also kept every model within 10% of the best error (67 in total) as "plausible", so I could show how uncertain the results are instead of reporting a single number.
