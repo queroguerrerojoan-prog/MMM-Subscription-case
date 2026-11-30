@@ -87,7 +87,7 @@ R² = 0.97. The average error on the 16 hold-out weeks is 1.3%. Both channels ha
 
 | Driver | Share of sign-ups (2 years) |
 |---|---|
-| Base (organic + season + Black Friday) | 50% |
+| Base (organic) | 50% |
 | Paid search | 28% |
 | Paid social | 23% |
 
