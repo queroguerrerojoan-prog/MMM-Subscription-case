@@ -36,8 +36,7 @@ That changes the questions marketing needs answered:
 | `member_signups` | New members that week (KPI) |
 | `search_spend` | Paid search spend, EUR. Always on, higher in peak season |
 | `social_spend` | Paid social spend, EUR. 4-week campaigns, then a low always-on level |
-| `season` | Travel demand index, peaking in January when people plan their summer |
-| `black_friday` | 1 in Black Friday weeks |
+| `new launches` | new tv programmes |
 
 > The figures have been slightly modified to protect the company's confidential information. The patterns, and therefore the conclusions, are the same as in the original data.
 
